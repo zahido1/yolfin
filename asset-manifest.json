@@ -1,17 +1,15 @@
 {
   "files": {
-    "main.css": "/yolfin/static/css/main.d38314cd.css",
-    "main.js": "/yolfin/static/js/main.531a509e.js",
+    "main.css": "/yolfin/static/css/main.b9e1c7b3.css",
+    "main.js": "/yolfin/static/js/main.be3041f7.js",
     "static/js/453.0e23f924.chunk.js": "/yolfin/static/js/453.0e23f924.chunk.js",
-    "static/media/garanti.png": "/yolfin/static/media/garanti.78fa646909e824e0a653.png",
-    "static/media/yapikredi.png": "/yolfin/static/media/yapikredi.e32b74babe2380d083d8.png",
     "index.html": "/yolfin/index.html",
-    "main.d38314cd.css.map": "/yolfin/static/css/main.d38314cd.css.map",
-    "main.531a509e.js.map": "/yolfin/static/js/main.531a509e.js.map",
+    "main.b9e1c7b3.css.map": "/yolfin/static/css/main.b9e1c7b3.css.map",
+    "main.be3041f7.js.map": "/yolfin/static/js/main.be3041f7.js.map",
     "453.0e23f924.chunk.js.map": "/yolfin/static/js/453.0e23f924.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d38314cd.css",
-    "static/js/main.531a509e.js"
+    "static/css/main.b9e1c7b3.css",
+    "static/js/main.be3041f7.js"
   ]
 }
